@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "issued": "2025-01-01",
+  "expires": "2025-01-20",
+  "source": "example-local",
+  "license": "MIT",
+  "goal": "fewer-omissions",
+  "permissions": [],
+  "spend": 0,
+  "send": false,
+  "private_export": false,
+  "destructive": false,
+  "sha256": "59c0a81d97110f150c2feb7c828e7059c95f3c34f3ac4fbfd9eec118528b6af9"
+}
