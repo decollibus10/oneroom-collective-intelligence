@@ -28,3 +28,7 @@ Give your assistant [the skill instructions](SKILL.md) before using these comman
 - `CIX: business [goal]` — explicit opt-in. Outline a generic workflow and a customer value hypothesis. Filter by observed need, feasibility, cost, risk and measurable value. For example, test whether a checklist reduces repeat requests by 10% without slowing replies. No client details or promised returns.
 
 Replace [goal] with your objective. Hold for clarification if mode or provenance is ambiguous. Modes change format only. Never include secrets or private material, expand scope, spend, send, publish, delegate or act without approval. The recipient chooses fit and may decline any change.
+
+## Examples
+
+- [Intake crate example](examples/example-intake-crate/) — a minimal synthetic submission packaged as an RO-Crate with a Frictionless data package, plus a script that validates it with the official `rocrate` and `frictionless` libraries. It proves format compatibility only; no research effect is claimed.

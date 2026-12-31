@@ -1,0 +1,38 @@
+{
+  "profile": "tabular-data-package",
+  "name": "test-valid-001",
+  "title": "Fictional invoice totals, 3 records",
+  "description": "Does the manifest validator accept a well-formed package?",
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "payload",
+      "path": "payload.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "record_id",
+            "type": "string"
+          },
+          {
+            "name": "field",
+            "type": "string"
+          },
+          {
+            "name": "expected",
+            "type": "integer"
+          },
+          {
+            "name": "observed",
+            "type": "integer"
+          }
+        ]
+      }
+    }
+  ],
+  "x-known-limitations": "Toy data, 3 records; proves format only, nothing about the world.",
+  "x-provenance": "hand-written fictional CSV, no generator, seed n/a",
+  "x-authority": false
+}

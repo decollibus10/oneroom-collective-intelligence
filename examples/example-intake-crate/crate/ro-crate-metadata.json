@@ -1,0 +1,73 @@
+{
+  "@context": "https://w3id.org/ro/crate/1.1/context",
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      "@id": "ro-crate-metadata.json",
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.1"
+      },
+      "about": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "./",
+      "@type": "Dataset",
+      "name": "Fictional invoice totals, 3 records",
+      "description": "Does the manifest validator accept a well-formed package?",
+      "datePublished": "2026-12-31",
+      "author": {
+        "@id": "#submitter"
+      },
+      "hasPart": [
+        {
+          "@id": "manifest.json"
+        },
+        {
+          "@id": "payload.csv"
+        },
+        {
+          "@id": "result.json"
+        },
+        {
+          "@id": "datapackage.json"
+        }
+      ],
+      "x-known-limitations": "Toy data, 3 records; proves format only, nothing about the world.",
+      "x-provenance": "hand-written fictional CSV, no generator, seed n/a",
+      "x-source": "generated locally for validator testing",
+      "x-authority": false,
+      "x-status": "DRAFT - local only, not shared"
+    },
+    {
+      "@id": "#submitter",
+      "@type": "Person",
+      "name": "Violet (fictional test)"
+    },
+    {
+      "@id": "manifest.json",
+      "@type": "File",
+      "contentSize": "594",
+      "sha256": "a78e5f0810da2a2612ff64e2ab95e1b342a4b019ceb733c687627200f7eca824"
+    },
+    {
+      "@id": "payload.csv",
+      "@type": "File",
+      "contentSize": "126",
+      "sha256": "d9d71655b7bb1166558baa9634ec7382e4acae499a307b075122ee32228a31df"
+    },
+    {
+      "@id": "result.json",
+      "@type": "File",
+      "contentSize": "468",
+      "sha256": "817162b55105da73f833a6528b24a9f867bb310dadc473aa235187cdb33ed0a7"
+    },
+    {
+      "@id": "datapackage.json",
+      "@type": "File",
+      "contentSize": "968",
+      "sha256": "a47010896ac0f1627ee24880e705387263b9b9540be003b0e1ef5292eeda8b82"
+    }
+  ]
+}

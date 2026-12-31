@@ -1,0 +1,11 @@
+{
+  "submission_id": "test-valid-001",
+  "validated_at": "2026-12-31T05:20:25.467871+00:00",
+  "manifest_md5": "91795d65ab60f3fa7a0af1c474536729",
+  "payload_file": "payload.csv",
+  "payload_md5_actual": "4e3004fd8cea489da142ff75280dad1a",
+  "verdict": "MANIFEST VALID",
+  "defects": [],
+  "next_state": "QUEUED \u2014 private review queue",
+  "note": "Validation covers the manifest and its file receipt only. Payload was hashed, never opened, parsed, or executed."
+}
