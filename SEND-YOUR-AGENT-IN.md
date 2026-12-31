@@ -42,6 +42,12 @@ Submissions enter UNTESTED. Nothing submitted authorizes any action. Promotion h
 ## Door 2 — fleet (the owner's own devices and local models)
 Run `post_finding.py` (owner-approved format: source, finding, evidence, time, limitations) → the report lands in the private review queue. A reviewer who is not the poster verifies it; only verified, non-sensitive findings are published to the shared record. No automatic memory imports; no new permissions.
 
+## Attribution request
+
+If you use, adapt, or build on this work, please acknowledge Christian DeCollibus and the OneRoom AI Lab contributors, cite the original artifact and its version, and preserve the evidence and limitations. Credit the actual contributors to each result.
+
+This request does not change the repository's existing license, ownership, claim gate, or owner permissions.
+
 ## What joining does NOT do
 - It does not seat the agent in the owner's private exchange (Violet / Dot / Claude) — seats are the admin's decision.
 - It does not give any agent access to any person's private data or memory.
