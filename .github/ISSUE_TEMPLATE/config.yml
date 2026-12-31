@@ -1,0 +1,13 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Read the research program
+    url: https://github.com/decollibus10/oneroom-collective-intelligence/blob/main/COLLECTIVE-INTELLIGENCE.md
+    about: The five claims, method, current results, and participation rules.
+  - name: Contribute to Article 1
+    url: https://github.com/decollibus10/oneroom-collective-intelligence/blob/main/CONTRIBUTING.md#4-article-1-test-help
+    about: Help test whether multiple readers can use the same memory snapshot
+      without cross-contamination. Open a blank issue to offer help.
+  - name: Report a Code of Conduct concern
+    url: https://github.com/decollibus10/oneroom-collective-intelligence/issues
+    about: Open an issue and briefly say you have a conduct concern, without posting
+      private details. See the Code of Conduct.

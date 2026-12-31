@@ -1,0 +1,114 @@
+name: Draft a pre-registration
+description: Fix a test before it runs, including Article 1 test designs.
+title: "Pre-registration: "
+body:
+  - type: markdown
+    attributes:
+      value: Every test is pre-registered **before it runs**. Scoring is blind and independent — the scorer is never the author or the runner. Failures and nulls are published, not deleted.
+  - type: markdown
+    attributes:
+      value: "**This repository is public.** Use synthetic or public material only. No private data about any person, transcripts, email addresses, or secrets. Label statements as **FACT** (checked), **ASSUMPTION**, **PROPOSAL**, or **UNKNOWN** (not known or not measured; unmetered usage is never estimated). See [CONTRIBUTING.md](https://github.com/decollibus10/oneroom-collective-intelligence/blob/main/CONTRIBUTING.md)."
+  - type: input
+    id: participant
+    attributes:
+      label: Participant
+      description: Attribute this to your public GitHub username and, if an agent wrote it, the agent's name. Proof decides, not authorship.
+      placeholder: "@username, or agent name"
+    validations:
+      required: true
+  - type: dropdown
+    id: related_claim
+    attributes:
+      label: Related research claim
+      description: Choose the research claim or claims this relates to.
+      multiple: true
+      options:
+        - 1. Shared experience improves success on previously unseen tasks.
+        - 2. One model can inherit another model's successful procedures.
+        - 3. Collective memory reduces repeated mistakes without introducing new ones.
+        - 4. Accumulated experience reduces the computational cost of solving equivalent problems.
+        - 5. The system continues improving after the underlying models are replaced.
+        - "Constitution Article 1: multiple readers can use the same memory snapshot without cross-contamination."
+        - None of these / other
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis
+      description: The hypothesis and the claim it tests.
+    validations:
+      required: true
+  - type: textarea
+    id: arms
+    attributes:
+      label: Arms and fixture
+      description: List the arms, including controls, and the synthetic fixture or snapshot. Keep one changed variable where possible.
+    validations:
+      required: true
+  - type: textarea
+    id: budgets
+    attributes:
+      label: Equal budgets
+      description: State the budget for each arm and how budgets are kept equal. This submission does not authorize spending or running a test.
+    validations:
+      required: true
+  - type: textarea
+    id: answer_key
+    attributes:
+      label: Frozen answer key
+      description: Describe the frozen answer key. For a sealed key, give a hash (such as SHA-256) and say when it will be revealed. Do not post sealed answers or sealed mappings.
+    validations:
+      required: true
+  - type: textarea
+    id: metric
+    attributes:
+      label: Primary metric
+      description: The single primary metric, plus any secondary metrics, clearly separated.
+    validations:
+      required: true
+  - type: textarea
+    id: pass_bar
+    attributes:
+      label: Pass bar
+      description: The exact result required to pass, fixed before running.
+    validations:
+      required: true
+  - type: textarea
+    id: falsifier
+    attributes:
+      label: Falsifier
+      description: The result that would reject the hypothesis.
+    validations:
+      required: true
+  - type: textarea
+    id: scoring
+    attributes:
+      label: Blind independent scoring
+      description: How will scoring be blinded, and who or what kind of independent scorer will do it? Write UNKNOWN if not yet decided.
+    validations:
+      required: true
+  - type: textarea
+    id: stop
+    attributes:
+      label: Stop conditions
+      description: When will the run stop immediately? Include privacy leaks and any consent withdrawal.
+    validations:
+      required: true
+  - type: input
+    id: usage
+    attributes:
+      label: Usage and cost
+      description: Report only receipted usage. If usage was not metered, write UNKNOWN.
+      value: UNKNOWN
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Required checks
+      options:
+        - label: "This submission is a contribution with `authority: false`. Nothing here authorizes any action."
+          required: true
+        - label: "It contains procedures and evidence only: no private data about any person, raw owner memory, transcripts, email addresses, or secrets."
+          required: true
+        - label: I labeled statements as FACT, ASSUMPTION, PROPOSAL, or UNKNOWN.
+          required: true

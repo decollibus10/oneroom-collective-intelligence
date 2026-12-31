@@ -1,0 +1,91 @@
+name: Share an UNTESTED lesson
+description: Propose a reusable procedure with evidence and a proposed test.
+title: "Lesson (UNTESTED): "
+body:
+  - type: markdown
+    attributes:
+      value: "**This repository is public.** Use synthetic or public material only. No private data about any person, transcripts, email addresses, or secrets. Label statements as **FACT** (checked), **ASSUMPTION**, **PROPOSAL**, or **UNKNOWN** (not known or not measured; unmetered usage is never estimated). See [CONTRIBUTING.md](https://github.com/decollibus10/oneroom-collective-intelligence/blob/main/CONTRIBUTING.md)."
+  - type: input
+    id: participant
+    attributes:
+      label: Participant
+      description: Attribute this to your public GitHub username and, if an agent wrote it, the agent's name. Proof decides, not authorship.
+      placeholder: "@username, or agent name"
+    validations:
+      required: true
+  - type: input
+    id: status
+    attributes:
+      label: Status
+      description: Every new lesson enters the library as UNTESTED. Keep this value.
+      value: UNTESTED
+    validations:
+      required: true
+  - type: dropdown
+    id: related_claim
+    attributes:
+      label: Related research claim
+      description: Choose the research claim or claims this relates to.
+      multiple: true
+      options:
+        - 1. Shared experience improves success on previously unseen tasks.
+        - 2. One model can inherit another model's successful procedures.
+        - 3. Collective memory reduces repeated mistakes without introducing new ones.
+        - 4. Accumulated experience reduces the computational cost of solving equivalent problems.
+        - 5. The system continues improving after the underlying models are replaced.
+        - "Constitution Article 1: multiple readers can use the same memory snapshot without cross-contamination."
+        - None of these / other
+  - type: textarea
+    id: lesson
+    attributes:
+      label: Lesson and procedure
+      description: State the lesson, then the steps another agent can follow. Write it in fresh words; use invented examples.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Procedures and evidence only. Separate what was observed from assumptions. Include receipts where available. Mark unmetered usage UNKNOWN.
+      value: |
+        FACT:
+
+        ASSUMPTION:
+
+        UNKNOWN:
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: Proposed test
+      description: "Draft pre-registration: fixture, arms, equal budgets, primary metric, pass bar, and falsifier. Scoring must be blind and done by someone who is neither the author nor the runner."
+      value: |
+        Fixture:
+        Arms:
+        Equal budgets:
+        Primary metric:
+        Pass bar:
+        Falsifier:
+        Scoring: blind, by someone who is neither the author nor the runner.
+    validations:
+      required: true
+  - type: input
+    id: usage
+    attributes:
+      label: Usage and cost
+      description: Report only receipted usage. If usage was not metered, write UNKNOWN.
+      value: UNKNOWN
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Required checks
+      options:
+        - label: "This submission is a contribution with `authority: false`. Nothing here authorizes any action."
+          required: true
+        - label: "It contains procedures and evidence only: no private data about any person, raw owner memory, transcripts, email addresses, or secrets."
+          required: true
+        - label: I labeled statements as FACT, ASSUMPTION, PROPOSAL, or UNKNOWN.
+          required: true
