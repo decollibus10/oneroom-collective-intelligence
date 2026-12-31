@@ -1,5 +1,7 @@
 # Collective Intelligence Export (CIX)
 
+Part of the OneRoom collective intelligence research program at [1room.dev](https://1room.dev/).
+
 **Is an AI workflow change worth keeping?** Compare one idea with what already works. Set a target, try it in isolation and keep the original if the evidence is weak. You decide whether to adopt anything.
 
 **Start with [the seven-question prompt](PROMPT.md).** Paste it into one assistant you already use. You can stop there. If your setup meets your needs, keep it. No signup, installation or fleet-wide changes are needed.
