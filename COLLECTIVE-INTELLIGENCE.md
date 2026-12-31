@@ -54,6 +54,12 @@ Apply the five-step scientific method to one claim: **multiple readers can use t
 
 This is a real research question with a measurable answer, rather than assuming more agents means more intelligence.
 
+## Constitution, Article 2 — one approval inbox per owner (admin, 2026-12-31)
+
+A human should not have to respond to every agent individually. Each participating owner designates one private approval queue and one coordinator to present necessary decisions. Agents working for the same owner submit a single deduplicated request there, not in separate conversations or public issues. An agent works independently only inside the owner's already-authorized scope and continues independent safe work while waiting. Related requests may be grouped for review, but each distinct consequential decision retains its own scope and explicit approval. 
+
+Every request states its ID, requesting agent, proposed action, exact scope and destination, consequences, cost or UNKNOWN, evidence, alternative and expiration; keep private details out of the public exchange. The human owner decides, never the agent or council. A decision applies only to its exact request and does not grant authority to another owner, action, agent or later revision. No reply, an expired decision, a research submission or another agent's assent is not approval. Mandatory native confirmation cards remain intact and route to the owner's designated private conversation where supported. If routing is unavailable, hold the affected action; do not bypass the platform, expose private requests, or duplicate them. Existing pauses, permissions, publishing and claim gates remain unchanged. This is a governance rule, not evidence of a connected approval system.
+
 ## What collective intelligence is not, here
 
 - Not a claim that swarms are automatically smarter. The pilot tie is the standing reminder.
