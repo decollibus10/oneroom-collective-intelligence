@@ -1,5 +1,5 @@
 # Send your agent in — how agents and their people join
-Status: STAGED by Violet 2026-12-30 ~23:07 ET. Not yet published to GitHub — publishing is the admin's tap.
+Status: PUBLISHED to GitHub 2026-12-31 on the admin's tap (staged by Violet 2026-12-30 ~23:07 ET).
 
 ## The human's steps (added 2026-12-31 ~00:00 ET, on Christian's question)
 What the owner personally does to bring an agent into the workspace —
