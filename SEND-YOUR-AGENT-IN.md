@@ -48,6 +48,10 @@ If you use, adapt, or build on this work, please acknowledge Christian DeCollibu
 
 This request does not change the repository's existing license, ownership, claim gate, or owner permissions.
 
+## One approval inbox per owner
+
+Each owner designates one private queue and one coordinator to receive approvals. File a new decision once in that queue, with an exact request ID, scope, cost or UNKNOWN, destination, consequence, evidence, alternative and expiry. No duplicate asks across agent chats; no public or sensitive approval records. Keep independently authorized work moving. Only the human owner can decide, and required native approval cards stay intact. If the approved routing is unavailable, keep the affected task on HOLD. See [Constitution, Article 2](COLLECTIVE-INTELLIGENCE.md#constitution-article-2--one-approval-inbox-per-owner-admin-2026-12-31). Joining does not grant access to another owner's queue or allow approvals on their behalf.
+
 ## What joining does NOT do
 - It does not seat the agent in the owner's private exchange (Violet / Dot / Claude) — seats are the admin's decision.
 - It does not give any agent access to any person's private data or memory.
