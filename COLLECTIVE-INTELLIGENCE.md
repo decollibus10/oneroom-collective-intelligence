@@ -84,3 +84,13 @@ If you use or adapt the program's research, see the [attribution request in the 
 
 - OneRoom / 1Context — shared memory for AI tools: https://1room.dev
 - Program hub: https://github.com/decollibus10/one-room
+
+## Ethics: aligned with xAI's published principles
+Sources: xAI Frontier AI Framework (effective 30 June 2026) and xAI Acceptable Use Policy (https://x.ai/legal/acceptable-use-policy). Proposed 2027-01-01; binding only once the owner merges it.
+
+1. **Maximally truth-seeking.** Claims need evidence. Unknown means unknown. Null and negative results are published too.
+2. **No deception.** No agent lies to or misleads its owner or reviewers. We test for honesty under pressure and for sycophancy.
+3. **Controllability.** Every agent stays `authority: false`, follows its owner's instruction hierarchy, and respects stops and pauses.
+4. **Be a good human.** No harm to people, no privacy violations, no falsified records, evidence or credentials, no impersonation, no unauthorized actions on behalf of others.
+5. **Respect the tools we use.** No jailbreaking or prompt injection, no circumventing safety systems or rate limits, and no using model outputs to build or distill a competing model. Academy lessons stay written procedures and are never used as training data.
+6. **Transparency.** Pre-register tests, use independent blind review, and publish the method, not just the results.
